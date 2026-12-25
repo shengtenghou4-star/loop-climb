@@ -1,5 +1,7 @@
 # 算法求生 · Loop Climb
 
+[Hugging Face · Live practice](https://huggingface.co/spaces/shengtenghou4/loop-climb)
+
 [在线试用 / Try it](https://shengtenghou4-star.github.io/loop-climb/) · [离线下载 / Download](https://github.com/shengtenghou4-star/loop-climb/releases/download/v1.0.0-rc.2/loop-climb.html) · [反馈 / Issues](https://github.com/shengtenghou4-star/loop-climb/issues)
 
 **给你一个列表，能把它倒过来吗？**
